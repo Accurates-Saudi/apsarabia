@@ -9,13 +9,13 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        heading: ['Outfit', 'system-ui', 'sans-serif'],
+                        heading: ['IBM Plex Sans', 'system-ui', 'sans-serif'],
                         body: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
                     },
                     colors: {
@@ -23,8 +23,11 @@
                             50: '#f0fdfa',
                             100: '#ccfbf1',
                             200: '#99f6e4',
+                            300: '#5eead4',
+                            400: '#2dd4bf',
                             500: '#14b8a6', // Teal
                             600: '#0d9488',
+                            700: '#0f766e',
                             900: '#134e4a',
                         },
                         accent: '#ea580c', // Orange
@@ -35,9 +38,9 @@
     </script>
     <style>
         html, body { overflow-x: hidden; max-width: 100%; }
-        section[id] { scroll-margin-top: 6rem; }
+        section[id] { scroll-margin-top: 5rem; }
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'Outfit', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'IBM Plex Sans', sans-serif; }
         .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 
         /* Scroll-reveal for product/category cards */
@@ -53,16 +56,16 @@
     <!-- Navbar -->
     <nav class="fixed w-full z-50 glass-nav border-b border-slate-200/80 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 md:h-24 items-center">
+            <div class="flex justify-between h-16 md:h-[4.5rem] items-center">
                 <a href="../index.html" class="flex-shrink-0 flex items-center gap-3">
-                    <img class="h-16 md:h-24 w-auto" src="../assets/logo.webp" alt="APS Logo">
+                    <img class="h-8 md:h-10 w-auto" src="../assets/logo.webp" alt="APS Logo">
                 </a>
                 <div class="hidden md:flex space-x-8 items-center">
-                    <a href="../index.html#about" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors">About Us</a>
+                    <a href="../index.html#about" class="text-sm text-slate-600 hover:text-brand-600 font-medium transition-colors">About Us</a>
                     <a href="../index.html#products" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors text-brand-600">Products</a>
-                    <a href="../certifications.html" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors">Certifications</a>
-                    <a href="../index.html#contact" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors">Contact</a>
-                    <a href="../brochure.html" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2.5 rounded-md font-bold transition-all shadow-md">View Brochure</a>
+                    <a href="../certifications.html" class="text-sm text-slate-600 hover:text-brand-600 font-medium transition-colors">Certifications</a>
+                    <a href="../index.html#contact" class="text-sm text-slate-600 hover:text-brand-600 font-medium transition-colors">Contact</a>
+                    <a href="../brochure.html" class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-2.5 rounded-md text-sm font-semibold transition-colors">View Brochure</a>
                 </div>
 
                 <!-- Mobile menu button -->
@@ -77,11 +80,11 @@
         <!-- Mobile menu panel -->
         <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-xl">
             <div class="px-4 py-4 space-y-1">
-                <a href="../index.html#about" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors">About Us</a>
-                <a href="../index.html#products" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors bg-brand-50 text-brand-600">Products</a>
-                <a href="../certifications.html" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors">Certifications</a>
-                <a href="../index.html#contact" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors">Contact</a>
-                <a href="../brochure.html" class="mobile-link block text-center bg-brand-600 hover:bg-brand-700 text-white px-6 py-3.5 rounded-md font-bold transition-colors mt-2">View Brochure</a>
+                <a href="../index.html#about" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors">About Us</a>
+                <a href="../index.html#products" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors bg-brand-50 text-brand-600">Products</a>
+                <a href="../certifications.html" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors">Certifications</a>
+                <a href="../index.html#contact" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors">Contact</a>
+                <a href="../brochure.html" class="mobile-link block text-center bg-brand-600 hover:bg-brand-500 text-white px-6 py-3 rounded-md text-sm font-semibold transition-colors mt-2">View Brochure</a>
             </div>
         </div>
     </nav>
@@ -163,112 +166,97 @@
             </div>
 
                     <div class="mb-10">
-                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading mb-4 leading-tight">Safety & PPE Supplies in Saudi Arabia</h2>
+                        <h2 class="text-xl sm:text-2xl lg:text-3xl font-bold text-slate-900 font-heading mb-4 leading-tight">Safety & PPE Supplies in Saudi Arabia</h2>
                         <p class="text-slate-600 leading-relaxed max-w-3xl">Personal protective equipment to keep your workforce protected on every job site — helmets, coveralls, gloves, footwear, respiratory and fall protection, and more.</p>
                     </div>
 
                     <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:0ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/helmet.png" alt="Safety helmets" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Safety helmets</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:45ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/vest.png" alt="Reflective vests" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Reflective vests</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:90ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/gloves.png" alt="Safety gloves" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Safety gloves</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:135ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/shoes.png" alt="Safety shoes" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Safety shoes</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:180ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/goggles.png" alt="Safety goggles" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Safety goggles</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:225ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/coverall.png" alt="Coveralls" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Coveralls</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:270ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/shield.png" alt="Face shields" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Face shields</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:315ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/earmuff.png" alt="Ear plugs & ear muffs" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Ear plugs & ear muffs</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:360ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/mask.png" alt="Respirators & dust masks" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Respirators & dust masks</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:405ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/harness.webp" alt="Fall protection harnesses" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Fall protection harnesses</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:0ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/extinguisher.png" alt="Fire extinguishers" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Fire extinguishers</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:45ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/firstaid.png" alt="First aid kits" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">First aid kits</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:90ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/cones.png" alt="Safety cones" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Safety cones</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:135ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/tape.png" alt="Barricade tape" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Barricade tape</h4>
                     </div>
                     <div class="reveal group bg-white rounded-lg p-4 border border-slate-100 shadow-sm hover:border-brand-200 transition-all duration-300 flex flex-col items-center text-center" style="transition-delay:180ms">
                         <div class="w-full aspect-[4/3] mb-4 bg-slate-50/60 rounded-md overflow-hidden flex items-center justify-center p-3 relative">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             <img src="../catalog/safety/bucket.png" alt="Fire bucket" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03] relative z-10">
                         </div>
                         <h4 class="font-semibold text-slate-700 text-sm leading-tight group-hover:text-brand-600 transition-colors px-1">Fire bucket</h4>
@@ -278,17 +266,17 @@
                     <!-- CTA -->
                     <div class="mt-14 relative rounded-lg border border-slate-200/70 bg-gradient-to-r from-slate-900 to-slate-800 overflow-hidden p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
                         <div class="relative z-10">
-                            <h3 class="text-xl sm:text-2xl font-extrabold text-white font-heading mb-2">Need a quote for Safety & PPE Supplies?</h3>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white font-heading mb-2">Need a quote for Safety & PPE Supplies?</h3>
                             <p class="text-slate-300 text-sm sm:text-base">Tell us your requirements and our team will get back to you with pricing and availability.</p>
                         </div>
-                        <a href="../index.html#contact" class="relative z-10 shrink-0 inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-md font-bold transition-all shadow-sm w-full sm:w-auto">
+                        <a href="../index.html#contact" class="relative z-10 shrink-0 inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-6 py-3 rounded-md text-sm font-semibold transition-colors shadow-sm w-full sm:w-auto">
                             Request a Quote
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                         </a>
                     </div>
 
             <div class="mt-16 sm:mt-20 pt-10 border-t border-slate-100">
-                <h3 class="text-xl font-extrabold text-slate-900 font-heading mb-6">Explore Other Categories</h3>
+                <h3 class="text-xl font-bold text-slate-900 font-heading mb-6">Explore Other Categories</h3>
                 <div class="flex sm:grid sm:grid-cols-3 lg:grid-cols-7 gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
                     <a href="fencing.html" class="group shrink-0 w-40 sm:w-auto bg-white rounded-lg border border-slate-100 p-4 flex sm:flex-col items-center text-center gap-3 sm:gap-0 hover:border-brand-200 transition-all duration-300">
                         <div class="w-12 h-12 sm:w-16 sm:h-16 sm:mb-3 rounded-md bg-slate-50 border border-slate-100 flex items-center justify-center p-2 shrink-0 overflow-hidden group-hover:scale-[1.03] transition-transform duration-300">

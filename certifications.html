@@ -9,13 +9,13 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        heading: ['Outfit', 'system-ui', 'sans-serif'],
+                        heading: ['IBM Plex Sans', 'system-ui', 'sans-serif'],
                         body: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
                     },
                     colors: {
@@ -23,8 +23,11 @@
                             50: '#f0fdfa',
                             100: '#ccfbf1',
                             200: '#99f6e4',
+                            300: '#5eead4',
+                            400: '#2dd4bf',
                             500: '#14b8a6', // Teal
                             600: '#0d9488',
+                            700: '#0f766e',
                             900: '#134e4a',
                         },
                         accent: '#ea580c', // Orange
@@ -35,9 +38,9 @@
     </script>
     <style>
         html, body { overflow-x: hidden; max-width: 100%; }
-        section[id] { scroll-margin-top: 6rem; }
+        section[id] { scroll-margin-top: 5rem; }
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'Outfit', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'IBM Plex Sans', sans-serif; }
         .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 
         /* Scroll-reveal for product/category cards */
@@ -53,16 +56,16 @@
     <!-- Navbar -->
     <nav class="fixed w-full z-50 glass-nav border-b border-slate-200/80 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 md:h-24 items-center">
+            <div class="flex justify-between h-16 md:h-[4.5rem] items-center">
                 <a href="index.html" class="flex-shrink-0 flex items-center gap-3">
-                    <img class="h-16 md:h-24 w-auto" src="assets/logo.webp" alt="APS Logo">
+                    <img class="h-8 md:h-10 w-auto" src="assets/logo.webp" alt="APS Logo">
                 </a>
                 <div class="hidden md:flex space-x-8 items-center">
-                    <a href="index.html#about" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors">About Us</a>
-                    <a href="index.html#products" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors">Products</a>
+                    <a href="index.html#about" class="text-sm text-slate-600 hover:text-brand-600 font-medium transition-colors">About Us</a>
+                    <a href="index.html#products" class="text-sm text-slate-600 hover:text-brand-600 font-medium transition-colors">Products</a>
                     <a href="certifications.html" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors text-brand-600">Certifications</a>
-                    <a href="index.html#contact" class="text-slate-600 hover:text-brand-600 font-semibold transition-colors">Contact</a>
-                    <a href="brochure.html" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2.5 rounded-md font-bold transition-all shadow-md">View Brochure</a>
+                    <a href="index.html#contact" class="text-sm text-slate-600 hover:text-brand-600 font-medium transition-colors">Contact</a>
+                    <a href="brochure.html" class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-2.5 rounded-md text-sm font-semibold transition-colors">View Brochure</a>
                 </div>
 
                 <!-- Mobile menu button -->
@@ -77,11 +80,11 @@
         <!-- Mobile menu panel -->
         <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-xl">
             <div class="px-4 py-4 space-y-1">
-                <a href="index.html#about" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors">About Us</a>
-                <a href="index.html#products" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors">Products</a>
-                <a href="certifications.html" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors bg-brand-50 text-brand-600">Certifications</a>
-                <a href="index.html#contact" class="mobile-link block px-4 py-3.5 rounded-md text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-semibold transition-colors">Contact</a>
-                <a href="brochure.html" class="mobile-link block text-center bg-brand-600 hover:bg-brand-700 text-white px-6 py-3.5 rounded-md font-bold transition-colors mt-2">View Brochure</a>
+                <a href="index.html#about" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors">About Us</a>
+                <a href="index.html#products" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors">Products</a>
+                <a href="certifications.html" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors bg-brand-50 text-brand-600">Certifications</a>
+                <a href="index.html#contact" class="mobile-link block px-4 py-3 rounded-md text-[0.95rem] text-slate-700 hover:bg-brand-50 hover:text-brand-600 font-medium transition-colors">Contact</a>
+                <a href="brochure.html" class="mobile-link block text-center bg-brand-600 hover:bg-brand-500 text-white px-6 py-3 rounded-md text-sm font-semibold transition-colors mt-2">View Brochure</a>
             </div>
         </div>
     </nav>
@@ -97,8 +100,8 @@
             <!-- Section heading -->
             <div class="text-center max-w-3xl mx-auto mb-14">
                 <h2 class="text-brand-600 font-bold tracking-widest uppercase text-sm mb-3">Our Certifications &amp; Registrations</h2>
-                <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 mb-6 font-heading">Approved. Certified. Trusted.</h3>
-                <p class="text-base sm:text-lg text-slate-600 leading-relaxed">We are registered and certified with leading organizations, ensuring compliance with the highest industry standards.</p>
+                <h3 class="text-2xl sm:text-3xl lg:text-[2.35rem] font-bold text-slate-900 mb-6 font-heading">Approved. Certified. Trusted.</h3>
+                <p class="text-[0.95rem] sm:text-base text-slate-600 leading-relaxed">We are registered and certified with leading organizations, ensuring compliance with the highest industry standards.</p>
             </div>
 
             <!-- Tinted backdrop so the white cards lift off the page -->
@@ -113,7 +116,7 @@
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                                 Quality Assurance
                             </div>
-                            <h4 class="text-2xl lg:text-3xl font-extrabold text-slate-900 font-heading leading-tight sm:whitespace-nowrap">
+                            <h4 class="text-2xl lg:text-3xl font-bold text-slate-900 font-heading leading-tight sm:whitespace-nowrap">
                                 ISO 9001:2015<br/><span class="text-brand-600">Certified Company</span>
                             </h4>
                         </div>
@@ -129,7 +132,7 @@
 
                         <div class="mt-auto">
                             <div class="border-t border-slate-100 pt-6 sm:pt-8">
-                                <a href="assets/iso.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-brand-600 text-white hover:bg-brand-700 rounded-md font-bold transition-all shadow-[0_0_20px_rgba(20,184,166,0.3)] hover:shadow-[0_0_30px_rgba(20,184,166,0.5)] w-full sm:w-auto group">
+                                <a href="assets/iso.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3 bg-brand-600 text-white hover:bg-brand-500 rounded-md text-sm font-semibold transition-colors w-full sm:w-auto group">
                                     <svg class="w-5 h-5 group-hover:scale-[1.03] transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
                                     View Certificate
                                 </a>
@@ -145,7 +148,7 @@
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                                     Saudi Aramco
                                 </div>
-                                <h4 class="text-2xl lg:text-3xl font-extrabold text-slate-900 font-heading leading-tight sm:whitespace-nowrap">
+                                <h4 class="text-2xl lg:text-3xl font-bold text-slate-900 font-heading leading-tight sm:whitespace-nowrap">
                                     Saudi Aramco<br/><span class="text-brand-600">Registered Vendor</span>
                                 </h4>
                             </div>
@@ -157,7 +160,7 @@
                         <!-- Vendor code -->
                         <div class="mt-6 sm:mt-8 bg-brand-50 border border-brand-100 rounded-lg px-6 py-4 sm:py-5 text-center">
                             <p class="text-[11px] font-bold tracking-widest uppercase text-slate-500 mb-1">Vendor Code</p>
-                            <p class="text-3xl sm:text-4xl font-extrabold text-brand-600 font-heading tracking-tight">10119665</p>
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-600 font-heading tracking-tight">10119665</p>
                         </div>
 
                         <!-- Details -->
@@ -202,7 +205,7 @@
 
                         <div class="mt-auto pt-6 sm:pt-10">
                             <div class="border-t border-slate-100 pt-6 sm:pt-8">
-                                <a href="assets/aramco-registration.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-brand-600 text-white hover:bg-brand-700 rounded-md font-bold transition-all shadow-[0_0_20px_rgba(20,184,166,0.3)] hover:shadow-[0_0_30px_rgba(20,184,166,0.5)] w-full sm:w-auto group">
+                                <a href="assets/aramco-registration.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3 bg-brand-600 text-white hover:bg-brand-500 rounded-md text-sm font-semibold transition-colors w-full sm:w-auto group">
                                     <svg class="w-5 h-5 group-hover:scale-[1.03] transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
                                     View Registration Letter (PDF)
                                 </a>
